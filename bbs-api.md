@@ -1,6 +1,9 @@
-日历
+## 日历
+
 web页：https://bbs.mihoyo.com/ys/obc/channel/map/193?bbs_presentation_style=no_header&visit_device=mobile
+
 get请求：https://api-static.mihoyo.com/common/blackboard/ys_obc/v1/get_activity_calendar?app_sn=ys_obc
+
 get请求返回：
 ```
 {
